@@ -1,0 +1,7 @@
+Hero Banner image
+<!-- <a href="/donate" // w-full on mobile, sm:w-auto on larger
+screens className={`inline-flex w-full sm:w-auto items-center justify-center
+rounded-full bg-gradient-to-r from-indigo-600 to-rose-600 px-6 sm:px-8 py-3.5
+text-base sm:text-lg font-semibold text-white shadow-xl shadow-indigo-600/30
+hover:from-indigo-700 hover:to-rose-700 ${focusRingClasses}
+focus-visible:ring-indigo-500 focus-visible:ring-offset-zinc-950/30`} > -->

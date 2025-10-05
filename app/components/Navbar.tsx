@@ -278,7 +278,7 @@ export default function Navbar() {
         }`}
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 pb-4">
-          <div className="rounded-xl border border-gray-200 bg-white shadow-2xl ring-1 ring-black/5">
+          <div className="rounded-xl border border-gray-2  00 bg-white shadow-2xl ring-1 ring-black/5">
             <ul className="flex flex-col divide-y divide-gray-100">
               {navLinks.map((link) => (
                 <li key={link.href}>

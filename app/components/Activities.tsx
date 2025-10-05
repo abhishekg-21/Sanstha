@@ -24,7 +24,7 @@ export default function Activities() {
       desc: "Organized free eye checkup camp for police officers and their families.",
       // Using a placeholder for compatibility, replace with your optimized image path in Next.js
       img: "/image/slider4.jpg",
-      href: "/activities/eye-checkup-camp",
+      href: "/our-activities/health/free-eye-checkup",
     },
     {
       title: "Tree Plantation Drive",
@@ -32,7 +32,7 @@ export default function Activities() {
       datetimeStart: "2021-02-23",
       desc: "Tree plantation and adoption drive across Maharashtra and India.",
       img: "/image/slider5.jpg",
-      href: "/activities/tree-plantation-drive",
+      href: "/our-activities/tree-plantaion/tree-plantation-drive",
     },
     {
       title: "Mask Distribution",
@@ -41,7 +41,7 @@ export default function Activities() {
       datetimeEnd: "2021-12",
       desc: "Distribution of free masks to underprivileged people.",
       img: "/image/slider2-1.jpg",
-      href: "/activities/mask-distribution",
+      href: "/our-activities/health/mask-distribution",
     },
   ];
 

@@ -142,31 +142,6 @@ export default function MaskDistribution() {
             </Link>
 
             {/* News Item 3 */}
-            <Link
-              href="/our-activities/health/mask-distribution"
-              className="flex gap-4 items-center hover:bg-gray-100 p-2 rounded-md transition"
-            >
-              <Image
-                src="/image/slider2-1.jpg"
-                alt="Tree Plantation"
-                width={80}
-                height={60}
-                className="w-20 h-20 rounded-md object-cover"
-              />
-              <div>
-                <p className="font-semibold text-gray-800 hover:underline hover:text-blue-600">
-                  Distribution of Free Masks To The Underprivileged
-                </p>
-                <div className="flex items-center text-sm text-gray-500 gap-4">
-                  <span className="hover:underline hover:text-blue-600">
-                    Sep 09, 2023
-                  </span>
-                  <span className="flex items-center gap-1 hover:underline hover:text-blue-600">
-                    <MessageSquare size={14} /> 0
-                  </span>
-                </div>
-              </div>
-            </Link>
           </ul>
         </div>
       </div>

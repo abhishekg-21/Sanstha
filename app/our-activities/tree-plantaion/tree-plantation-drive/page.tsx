@@ -122,31 +122,6 @@ export default function TreePlantationActivity() {
             </Link>
 
             {/* News Item 2 */}
-            <Link
-              href="/our-activities/tree-plantaion/tree-plantation-drive"
-              className="flex gap-4 items-center hover:bg-gray-100 p-2 rounded-md transition"
-            >
-              <Image
-                src="/image/slider5.jpg"
-                alt="Tree Plantation"
-                width={80}
-                height={80}
-                className="w-20 h-20 rounded-md object-cover"
-              />
-              <div>
-                <p className="font-semibold text-gray-800 hover:underline hover:text-blue-600">
-                  Tree Plantation and Adoption Drive
-                </p>
-                <div className="flex items-center text-sm text-gray-500 gap-4">
-                  <span className="hover:underline hover:text-blue-600">
-                    Sep 09, 2023
-                  </span>
-                  <span className="flex items-center gap-1 hover:underline hover:text-blue-600">
-                    <MessageSquare size={14} /> 0
-                  </span>
-                </div>
-              </div>
-            </Link>
 
             {/* News Item 3 */}
             <Link

@@ -82,31 +82,6 @@ export default function FreeEyeCheckupCamp() {
           <h2 className="text-xl font-bold mb-4 text-gray-900">Recent News</h2>
           <ul className="space-y-6">
             {/* News Item 1 */}
-            <Link
-              href="/our-activities/health/free-eye-checkup"
-              className="flex gap-4 items-center hover:bg-gray-100 p-2 rounded-md transition"
-            >
-              <Image
-                src="/image/slider4.jpg"
-                alt="Free Eye Checkup Camp"
-                width={80}
-                height={60}
-                className="w-20 h-20 rounded-md object-cover"
-              />
-              <div>
-                <p className="font-semibold text-gray-800 hover:underline hover:text-blue-600">
-                  Free Eye Checkup Camp
-                </p>
-                <div className="flex items-center text-sm text-gray-500 gap-4">
-                  <span className="hover:underline hover:text-blue-600">
-                    Sep 09, 2023
-                  </span>
-                  <span className="flex items-center gap-1 hover:underline hover:text-blue-600">
-                    <MessageSquare size={14} /> 0
-                  </span>
-                </div>
-              </div>
-            </Link>
 
             {/* News Item 2 */}
             <Link
